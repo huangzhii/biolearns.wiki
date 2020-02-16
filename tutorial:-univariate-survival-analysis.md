@@ -27,3 +27,4 @@ test_statistic, p_value = logrank_results.test_statistic, logrank_results.p_valu
 
 The output figure looks like:
 
+![](https://github.com/huangzhii/biolearns/blob/master/figures/survival_plot_BRCA_ABLIM3.png)
