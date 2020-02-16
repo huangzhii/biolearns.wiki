@@ -21,6 +21,8 @@ pip install biolearns
 
 [[tutorial:lmQCM|tutorial: coexpression analysis]]
 
+[[tutorial:univariate survival analysis|tutorial: univariate survival analysis]]
+
 ## Current available modules
 
 [[dataset|dataset]]
