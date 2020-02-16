@@ -12,13 +12,15 @@ mRNAseq = brca.mRNAseq
 clinical = brca.clinical
 ```
 
-===== All avaialble TCGA cancer =====
-|              ^ Barcode            ^ Cancer full name          ^ Version            ^
-^ 1      |  ACC          |  Adrenocortical carcinoma     | 2016_01_28 |
-^ 2      |  BLCA         |  Bladder urothelial carcinoma         | 2016_01_28 |
-^ 3      |  BRCA         |  Breast invasive carcinoma    | 2016_01_28 |
-^ 4      |  CESC         |  Cervical and endocervical cancers    | 2016_01_28 |
-^ 5      |  CHOL         |  Cholangiocarcinoma   | 2016_01_28 |
+## All avaialble TCGA cancer
+
+|              | Barcode            | Cancer full name         | Version            |
+|---|---|---|---|
+| 1      |  ACC          |  Adrenocortical carcinoma     | 2016_01_28 |
+| 2      |  BLCA         |  Bladder urothelial carcinoma         | 2016_01_28 |
+| 3      |  BRCA         |  Breast invasive carcinoma    | 2016_01_28 |
+| 4      |  CESC         |  Cervical and endocervical cancers    | 2016_01_28 |
+| 5      |  CHOL         |  Cholangiocarcinoma   | 2016_01_28 |
 ^ 6      |  COAD         |  Colon adenocarcinoma         | 2016_01_28 |
 ^ 7      |  COADREAD     |  Colorectal adenocarcinoma    | 2016_01_28 |
 ^ 8      |  DLBC         |  Lymphoid Neoplasm Diffuse Large B-cell Lymphoma      | 2016_01_28 |
