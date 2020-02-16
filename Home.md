@@ -2,7 +2,6 @@
 
 <img src="http://www.biolearns.com/img/logo.png" alt="biolearns" style="height:20"/>
 
-![biolearns](http://www.biolearns.com/img/logo.png | width=100)
 
 Current version: 0.0.7
 
