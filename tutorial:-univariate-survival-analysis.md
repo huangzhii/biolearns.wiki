@@ -24,3 +24,6 @@ e = brca.overall_survival_event[np.nonzero(np.in1d(bcd, bcd_p))[0]]
 logrank_results, fig = logranktest(r[~np.isnan(t)], t[~np.isnan(t)], e[~np.isnan(t)])
 test_statistic, p_value = logrank_results.test_statistic, logrank_results.p_value
 ```
+
+The output figure looks like:
+
