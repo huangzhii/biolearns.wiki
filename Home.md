@@ -1,6 +1,7 @@
 # Welcome to the biolearns wiki!
 
 <img src="http://www.biolearns.com/img/logo.png" alt="biolearns" style="height:20"/>
+
 ![biolearns](http://www.biolearns.com/img/logo.png){:height="50%" width="50%"}
 
 Current version: 0.0.7
