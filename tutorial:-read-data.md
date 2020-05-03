@@ -16,7 +16,7 @@ mRNAseq = brca.mRNAseq
 clinical = brca.clinical
 ```
 
-## All avaialble TCGA cancer
+## All available TCGA cancers
 
 |              | Barcode            | Cancer full name         | Version            |
 |---|---|---|---|
